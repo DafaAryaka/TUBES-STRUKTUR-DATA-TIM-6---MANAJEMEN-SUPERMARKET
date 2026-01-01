@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1766733032 source:c:\users\lenovo\onedrive\desktop\tubes std\project mll\main.cpp
+	<iostream>
+	"MLL.h"
+
+1766685122 c:\users\lenovo\onedrive\desktop\tubes std\project mll\mll.h
+	<string>
+
+1767097954 source:c:\users\lenovo\onedrive\desktop\tubes std\project mll\mll.cpp
+	"MLL.h"
+	<iostream>
+
